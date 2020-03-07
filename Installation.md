@@ -1,4 +1,7 @@
 # Installation #
+
+_This package publishes a config/modelauditlogger.php file. If you already have a file by that name, you must rename or remove it._
+
 _You can install the package via composer_
 `composer require prolific-hue/modelauditlogger`
 

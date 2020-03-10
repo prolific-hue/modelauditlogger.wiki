@@ -1,3 +1,10 @@
-[Installation](https://github.com/prolific-hue/modelauditlogger/wiki/Installation)  
-[Configuaration](https://github.com/prolific-hue/modelauditlogger/wiki/Configuaration)  
-[How-to-use](https://github.com/prolific-hue/modelauditlogger/wiki/How-to-use)
+### [Installation](Installation)  
+### [Configuaration](Configuaration) 
+### How to
+- [Add model changes logs](Add-model-changes-logs.md) 
+- [Evaluate relation values](Evaluate-relation-values)
+- [Retrieve model logs](Retrieve-model-logs.md)
+- [Adding custom column name](Adding-custom-column-name)
+- [Adding blacklist column name](Adding-blacklist-column-name)
+- [Archiving model logs](Archiving-model-logs)
+- [Retrive archived logs](Retrive-archived-logs)

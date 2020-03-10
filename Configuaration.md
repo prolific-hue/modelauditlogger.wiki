@@ -29,7 +29,7 @@ It is used for storing archived logs.
 
 ### Column setting
 This package gives you convenient way to change the column name of Models.
-For e.g: Your table has column name _reg_mobile_ instead you have to named column as _Registered Mobile No._
+For e.g: Your table has column name _reg_mobile_ instead you like to named column as _Registered Mobile No._
 you can add as multiple column aliases in that, like this  
 `'column' => [`  
    `'alias' => ['reg_mobile' => 'Registered Mobile No.', 'updated_at' => 'Last modified at']`   

@@ -1,16 +1,19 @@
 ## Retrieving Model logs 
 
+```
+<?php    
+namespace App\Http\Controllers;  
+use App\Blog;  
+   
+class BlogController extend Controllers{  
+   
+	public function getLogs($id){  
+		$blog = Blog::findOrFail($id);  
+		return $blog->setAuditLogs()->latest()->get();  
+	}
+} 
+```  
 
-`<?php`    
-`namespace App\Http\Controllers;`  
-`use App\Blog;`  
-` `  
-`class BlogController {`  
-` `  
-`public function getLogs($id){`  
-`$blog = Blog::findOrFail($id);`  
-`return $blog->setAuditLogs()->latest()->get();`  
-`}`  
 
 Not only that, but you also add condition like this  
 `$blog->setAuditLogs()->where('user_id', \Auth::id())->orderBy('created_at', 'asc')->get()`  

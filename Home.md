@@ -7,10 +7,13 @@ _You can install the package via composer_
 
 _Optional: The service provider will automatically get registered. 
 Or you may manually add the service provider in your config/app.php file_:  
-`'providers' => [
+
+```
+'providers' => [
     // ...
     ProlificHue\ModelAuditLogger\ModelAuditLoggerServiceProvider::class,
-];`  
+];
+``` 
 
 Publish **config/modelauditlogger.php** file by using command  `php artisan vendor:publish --provider="ProlificHue\ModelAuditLogger\ModelAuditLoggerServiceProvider" --tag=config`  
 

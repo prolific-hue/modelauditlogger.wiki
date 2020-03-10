@@ -34,9 +34,11 @@ You can also blacklist columns, which you don't like to watch changes of specifi
 
 
 ## You can also add multiple authentication guards, for preserving logs  
-`'auth' => [`  
-   `'guards' => ['web', 'api']`   
-`]`
+```
+'auth' => [  
+   'guards' => ['web', 'api']
+]
+```
 
 
 ## You can change your default model class  

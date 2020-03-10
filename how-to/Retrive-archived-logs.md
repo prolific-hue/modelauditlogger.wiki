@@ -1,18 +1,22 @@
 ## Retrive archived logs
 
 
-`<?php`    
-`namespace App\Http\Controllers;`  
-`use App\Blog;`  
-` `  
-`class BlogController {`  
-` `  
-`public function getLogs($id){`  
-`$blog = Blog::findOrFail($id);`   
-`$from = '2020-01-01';`  
-`$to = '2020-03-01';`    
-`return $blog->setArchiveAuditLogs($from, $to)->latest()->get();`  
-`}`  
+```
+<?php    
+namespace App\Http\Controllers;  
+use App\Blog;  
+   
+class BlogController {  
+   
+	public function getLogs($id){  
+		$blog = Blog::findOrFail($id);   
+		$from = '2020-01-01';  
+		$to = '2020-03-01';    
+		return $blog->setArchiveAuditLogs($from, $to)->latest()->get();  
+	}
+	
+}
+```  
 
 Not only that, but you also add condition like this  
 `$blog->setAuditLogs()->where('user_id', \Auth::id())->orderBy('created_at', 'asc')->get()`  

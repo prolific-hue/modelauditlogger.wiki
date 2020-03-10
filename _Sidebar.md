@@ -1,9 +1,9 @@
 ### [Installation](Home)  
 ### [Configuaration](Configuaration) 
 ### How to
-1. [Add model changes logs](Add-model-changes-logs.md) 
+1. [Add model changes logs](Add-model-changes-logs) 
 2. [Evaluate relation values](Evaluate-relation-values)
-3. [Retrieve model logs](Retrieve-model-logs.md)
+3. [Retrieve model logs](Retrieve-model-logs)
 4. [Adding custom column name](Adding-custom-column-name)
 5. [Adding blacklist column name](Adding-blacklist-column-name)
 6. [Archiving model logs](Archiving-model-logs)
